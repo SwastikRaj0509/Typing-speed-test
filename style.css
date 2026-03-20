@@ -1,0 +1,33 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+}
+
+.container {
+    margin-top: 80px;
+}
+
+textarea {
+    width: 300px;
+    height: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+
+#sentence {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
